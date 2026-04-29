@@ -298,9 +298,33 @@ Für die Energietechnik bedeutet das: Bei jeder Umwandlung muss die Energiebilan
 
 #### Der zweite Hauptsatz: Grenzen der Umwandlung
 
-Der **zweite Hauptsatz der Thermodynamik** schränkt ein, *in welche Richtung* Energieumwandlungen spontan ablaufen können. Er besagt im Kern: Wärme fließt von selbst nur von warm nach kalt, nie umgekehrt. Oder äquivalent formuliert: Es ist unmöglich, eine periodisch arbeitende Maschine zu konstruieren, die nichts weiter bewirkt als die Umwandlung von Wärme in Arbeit.
+Der **zweite Hauptsatz der Thermodynamik** schränkt ein, *in welche Richtung* Energieumwandlungen spontan ablaufen können. Er kann auf vielfältige Art formuliert werden:
 
 {{1}}
+- Als Beobachtung: Wärme fließt **von selbst** nur von warm nach kalt, nie umgekehrt.
+{{2}}
+- Ingenieurmäßig: Es ist unmöglich, eine periodisch arbeitende Maschine zu konstruieren, die **nichts weiter bewirkt** als die Umwandlung von Wärme in Arbeit.
+{{3}}
+- Thermodynamisch: Ein Prozess läuft nur freiwillig ab, wenn die **Entropie im Gesamtsystem zunimmt**.
+{{4}}
+- Die **Entropie** (in J/K) kann dabei anschaulich als Maß für die **thermodynamische Gleichverteilung** aufgefasst werden, z. B. gleichmäßige Verteilung von Wärme in der Umgebung.
+{{5}}
+*****
+- Die **Entropiedifferenz** folgt aus der **temperaturbezogenen Wärmebilanz**. Beispiel: Abkühlung einer Kaffeetasse (60 °C) in einer Umgebung (20 °C) – Entropieproduktion für den Übergang von 30 J. 
+
+$$
+  \Delta s = \frac{\Delta\dot{Q}}{T_\text{Tasse}} + \frac{\Delta\dot{Q}}{T_\text{Umgebung}} = \frac{-30\ \text{J}}{333\ \text{K}} + \frac{30\ \text{J}}{293\ \text{K}} = 0,0123\ \text{J}/\text{K}
+$$
+*****
+{{6}}
+*****
+- Die **Entropieproduktion** hilft bei der Unterscheidung technisch möglicher Umwandlungen:
+  
+  + $\Delta s > 0$ → Irreversibler, freiwillig ablaufender Prozess.
+  + $\Delta s = 0$ → Reversibler, theoretisch wichtiger Grenzfall.
+  + $\Delta s < 0$ → Prozess läuft nur unter Aufnahme von Exergie (Arbeit) ab, nicht freiwillig.
+******
+{{7}}
 Daraus folgt eine fundamentale Asymmetrie: **Mechanische, elektrische und chemische Energie lassen sich (theoretisch) vollständig ineinander umwandeln. Wärme lässt sich dagegen nur teilweise in Arbeit umwandeln** – der Rest muss als Abwärme an die Umgebung abgegeben werden. Diese Asymmetrie hat weitreichende Konsequenzen für die Energietechnik: Sie erklärt, warum selbst moderne GuD-Kombikraftwerke gerade 60 % Wirkungsgrad erreichen, aber auch, warum Wärmepumpen so effizient sind.
 
 #### Der Carnot-Wirkungsgrad
@@ -315,6 +339,19 @@ Hierbei sind $T_\text{kalt}$ und $T_\text{heiß}$ die absoluten Temperaturen (in
 
 {{1}}
 *****
+Für die Herleitung werden einfach der erste und zweite Hauptsatz gemeinsam in die Formel für den Wirkungsgrad eingesetzt:
+
+- Wirkungsgrad: $ \eta = \frac{{P}_{el.}}{\dot{Q}_{zu}} $
+
+- erster Hauptsatz: $ \dot{Q}_{zu} - \dot{Q}_{ab} - P_{el.} = 0 $
+
+- zweiter Hauptsatz (reversibler Grenzfall): $ \frac{\dot Q_{ab}}{\dot Q_{zu}} = \frac{T_{ab}}{T_{zu}} $
+
+- Carnot-Wirkungsgrad: $ \eta_{Carnot} = 1- \frac{T_{ab}}{T_{zu}} $
+*****
+
+{{2}}
+*****
 **Beispiel:** Ein Biomassekraftwerk erzeugt Dampf bei ca. 550 °C (823 K) und kühlt mit Flusswasser bei ca. 20 °C (293 K):
 
 $$
@@ -324,7 +361,7 @@ $$
 Der tatsächliche Wirkungsgrad liegt bei ca. 38–46 % – deutlich unter der Carnot-Grenze, aber durch diese erklärbar.
 *****
 
-{{2}}
+{{3}}
 *****
 Berechnen Sie den Carnot-Wirkungsgrad für ein Gaskraftwerk mit einer Verbrennungstemperatur von 1.200 °C und einer Kühlmitteltemperatur von 25 °C. Geben Sie das Ergebnis in Prozent an.
 
@@ -689,10 +726,24 @@ Wie viel Primärenergie wird für die Produktion von 10 GWh elektrischer Energie
 {{1}}
 > **Diskussionsimpuls:** *Nur rund 20 % des deutschen Endenergieverbrauchs entfallen auf Strom – der Rest ist Wärme und Verkehr, großteils fossil. Was bedeutet das für den künftigen Strombedarf, wenn Wärmepumpen und Elektroautos fossile Heizungen und Treibstoff ersetzen sollen?*
 	
+#### Klimawandel
+
+Konkrete Folgen für Europa:
+
+- steigende Mortalitätsrate, z. B. durch Hitzestress und Vektor-Krankheiten (Dengue-Virus, FSME, …)
+- Überflutungen von Küstenregionen
+- Überflutungen durch Starkregen
+- Rückgang der Biodiversität und Lebensmittelproduktion
+- Verschärfung von Wasserknappheit
+
+{{1}}
+![](https://www.ipcc.ch/report/ar6/syr/downloads/figures/IPCC_AR6_SYR_Figure_3_3_2.png "Folgen des Klimawandels laut IPCC.")
+
 #### Energietransition und Energiewende
 
 Nicht nur die Menge, sondern auch die **Zusammensetzung** des globalen Primärenergiemixes hat sich tiefgreifend verändert. Diese **Energietransition** findet aber nicht überall gleichzeitig statt, sie zeigt auch eine starke Abhängigkeit vom Einkommen. Man spricht vom »energy stack« oder – vereinfachend – von der **Energieleiter** (*energy ladder*), wobei dabei die Überlappungen vereinfachend aufgelöst werden[^van_der_kroon_2013].
 
+{{1}}
 ``` ascii Der »Energy Stack« – die Energietransition hängt auch vom Einkommen ab.
                                      Moderne Brennstoffe
                                      +----------------------+ ---
@@ -721,7 +772,21 @@ Nicht nur die Menge, sondern auch die **Zusammensetzung** des globalen Primären
          Einkommen             Einkommen         Einkommen
 ```
 
-Jede Transition verlief über mehrere Jahrzehnte und vollständig verdrängt wurde kein Energieträger. Kohle, Öl und Gas **koexistieren** heute mit Biomasse, Kernenergie und Erneuerbaren, sogar mit traditionellen Brennstoffen. In Abgrenzung zur Energietransition meint die **Energiewende** den Schritt hin zu einer elektrizitätsbasierten, regenerativen Stromerzeugung.
+{{2}}
+Jede Transition verlief über mehrere Jahrzehnte und vollständig verdrängt wurde kein Energieträger. Kohle, Öl und Gas **koexistieren** heute mit Biomasse, Kernenergie und Erneuerbaren, sogar mit traditionellen Brennstoffen. 
+
+{{3}}
+In Abgrenzung zur Energietransition meint die **Energiewende** den Schritt hin zu einer elektrizitätsbasierten, regenerativen Stromerzeugung.
+
+{{4}}
+*****
+Motivation der **Energiewende**:
+
+- Klimawandel und dessen soziale Kosten begrenzen
+- Souveränität von Staaten erhöhen, dessen fossile Energielager limitiert sind
+- humantoxische Immissionen reduzieren
+- preiswerte und resiliente Energieversorgung sicherstellen
+*****
 
 [^van_der_kroon_2023]: Van der Kroon, B., Brouwer, R., & Van Beukering, P. J. (2013). The energy ladder: Theoretical myth or empirical truth? Results from a meta-analysis. Renewable and sustainable energy reviews, 20, 504-513. [https://doi.org/10.1016/j.rser.2012.11.045](https://doi.org/10.1016/j.rser.2012.11.045)
 
