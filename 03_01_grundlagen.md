@@ -790,6 +790,90 @@ Motivation der **Energiewende**:
 
 [^van_der_kroon_2023]: Van der Kroon, B., Brouwer, R., & Van Beukering, P. J. (2013). The energy ladder: Theoretical myth or empirical truth? Results from a meta-analysis. Renewable and sustainable energy reviews, 20, 504-513. [https://doi.org/10.1016/j.rser.2012.11.045](https://doi.org/10.1016/j.rser.2012.11.045)
 
+#### All Electric Society und Sektorenkopplung
+
+**Pre-Transformation**
+
+![](./fig/rm_esym_traditionell.svg "Vor der Transformation waren Energiesysteme stark in Sparten oder Sektoren getrennt. Fossile Energiequellen dominierten. Optimierungsgrößen waren monetärer Art.")
+
+{{1}}
+*****
+Das Energieversorgungssystem gegen Ende des 20. Jahrhunderts zeichnet sich aus durch
+
+* ausgeprägte **Energiesektoren**,
+* **unidirektionalen** Energiefluss,
+* **zentrale** Großkraftwerke,
+* Dominanz **fossiler** Primärenergienutzung, und
+* **monetäre** Optimierung.
+*****
+
+{{2}}
+*****
+**Pre-Transformations-Planung**
+
+Strom- und Wärmeversorgung für Quartiere oder größere Liegenschaften:
+
+* **Stromversorgung**: Netzanschluss, Dimensionierung von Querschnitten und Schutzeinrichtungen, eventuell Notstromversorgung
+* **Wärmeversorgung**: Wahl eines oder mehrerer fossiler Energieträger, Dimensionierung der Wärmeerzeuger nach **Norm-Heizlast**, Speicherdimensionierung aus Erfahrung.
+*****
+
+{{3}}
+*****
+**Post-Transformation**
+
+![](./fig/rm_esym_transformiert.svg "Transformierte Energiesysteme sind stark vernetzt, regenerativ und vorwiegend elektrisch.")
+*****
+
+{{4}}
+*****
+Die Transformation unseres Energieversorgungssystems ist gekennzeichnet durch
+
+* hohe **Vernetzung** und **Kopplung** der Energiesektoren,
+* **bidirektionale** Energieflüsse,
+* Technologie**vielfalt** und **dezentrale** Strukturen,
+* Dominanz **elektrischer** Systeme und
+* neben monetärer Optimierung Minimierung von **Emissionen** als Zielgröße.
+*****
+
+{{5}}
+*****
+Weitere Zielgrößen können sein
+
+* Unabhängigkeit von bestimmten Staaten,
+
+* Preisstabilität und Prognosesicherheit,
+
+* LCA (*Life Cycle Analysis*)-Kenngrößen.
+*****
+
+{{6}}
+*****
+Konsumenten werden zu Produzenten, sogenannten »**Prosumern**«, die an Energiemäkten als Anbieter auftreten. **Lokale Energiemärkte** können sich bilden. **Digitalisierung** erhält eine hohe Priorität.
+*****
+
+{{7}}
+*****
+**Post-Transformation-Planung**
+
+* Sektorenkopplung
+
+  - Systeme beeinflussen sich gegenseitig
+  - gemeinsame Planung von Wärme- und Stromversorgung
+
+* Technologievielfalt
+
+  - viele Kombinationsmöglichkeiten
+  - bidirektionale Energieflüsse
+  - hohe Systemkomplexität
+
+* Multikriterielle Bewertung
+
+  - Kosten
+  - Emissionen
+  - Unabhängigkeit
+  - Stabilität
+*****
+
 ### Zusammenfassung Modul 1
 
 {{1}}
@@ -808,3 +892,5 @@ Motivation der **Energiewende**:
 - Deutschland erzeugt bereits über 50 % seines Stroms aus erneuerbaren Energien, aber erst ca. 20 % der gesamten Endenergie.
 {{8}}
 - Die **Wirkungsgradmethode** in der Energiestatistik führt dazu, dass der Beitrag erneuerbarer Energien zum Primärenergiemix geringer ausfällt, als in der Endenergiebilanz.
+{{9}}
+- Künftige Energieversorgungssystme sind **elektrisch dominiert**, **vernetzt**, und **bidirektional**.

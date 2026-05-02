@@ -307,7 +307,200 @@ Die **Kraftwerksstrategie** der Bundesregierung sieht vor:
 | GuD (Erdgas) | 58–63 %      | hoch         | mittel (~350 g/kWh)      | Mittellast               |
 | KWK (Erdgas) | 38–45 %      | mittel       | mittel                   | Grundlast (wärmegeführt) |
 
-### 2.2 Regenerative Stromerzeugung
+### 2.2 Biogene Brennstoffe
+
+Im Kontext der Energiewende und der Treibhausgasminderung gewinnt der Einsatz **biogener Brennstoffe** an Bedeutung.
+
+#### Überblick
+
+Biogene Brennstoffe lassen sich nach ihrem Aggregatzustand und ihrer Herkunft systematisieren:
+
+``` ascii Systematik biogener Brennstoffe.
+          
+                             Biogene Brennstoffe
+                                       |
+             +-------------------------+-------------------------------+
+             |                         |                               |
+            Gase                 Flüssigkeiten                     Feststoffe
+             |                         |                               |
+     +-------+--------+           +----+----+              +-----------+---------+
+     |       |        |           |         |              |           |         |
+  Biogas Biomethan Holzgas   Pflanzenöl Bioethanol   Holzpellets Hackschnitzel Stroh
+
+```
+
+##### Gasförmige biogene Brennstoffe
+
+{{1}}
+*****
+- **Biogas** entsteht durch anaerobe Vergärung organischer Substrate (Gülle, Energiepflanzen, Bioabfälle) und besteht typischerweise zu 
+   
+  + 50–65 % aus Methan (CH₄) und zu 
+  + 35–50 % aus Kohlendioxid (CO₂), 
+  + ergänzt durch Spurenbestandteile wie Schwefelwasserstoff (H₂S), Ammoniak (NH₃) und Wasserdampf.
+
+  Biogas ist der mit Abstand am häufigsten eingesetzte biogene Brennstoff in KWK-Anlagen, insbesondere in Kombination mit BHKW.
+*****
+
+{{2}}
+- **Biomethan** ist aufbereitetes Biogas, das auf Erdgasqualität gereinigt wurde (CH₄-Anteil > 96 %). Es kann direkt in das Erdgasnetz eingespeist und an beliebiger Stelle in KWK-Anlagen genutzt werden. Die Aufbereitung umfasst die Entfernung von CO₂, H₂S, Wasser und Spurenstoffen.
+
+{{3}}
+*****
+- **Holzgas** wird durch thermochemische Vergasung von Holz oder Holzresten erzeugt. Es enthält
+
+  + Wasserstoff (H₂), 
+  + Kohlenmonoxid (CO), 
+  + Methan (CH₄) und 
+  + Kohlendioxid (CO₂). 
+  
+  Holzgas hat einen deutlich niedrigeren Heizwert als Erdgas und erfordert spezielle motorische Anpassungen.
+*****
+
+##### Flüssige biogene Brennstoffe
+
+{{1}}
+- **Pflanzenöl** (z. B. Rapsöl oder Palmöl) kann in modifizierten Zündstrahlmotoren oder Dieselmotoren eingesetzt werden. Die höhere Viskosität und das abweichende Verbrennungsverhalten erfordern angepasste Einspritzsysteme und Vorwärmung.
+
+{{2}}
+- **Bioethanol** wird aus zucker- oder stärkehaltigen Pflanzen gewonnen und kann in Ottomotoren eingesetzt werden. Die KWK-Nutzung ist jedoch selten, da Bioethanol vorwiegend im Verkehrssektor eingesetzt wird.
+
+
+##### Feste biogene Brennstoffe
+
+{{1}}
+- **Holzpellets und Holzhackschnitzel** werden
+
+  + in Dampfkesseln verbrannt, die einen Dampfturbinenprozess speisen, oder 
+  + in Stirling-Motoren mit externer Verbrennung eingesetzt.
+
+{{2}}
+- **Stroh** und andere landwirtschaftliche Reststoffe können in Dampferzeugern verbrannt werden, stellen aber hohe Anforderungen an die Feuerungstechnik (Aschegehalt, Korrosion, Emissionen).
+
+{{3}}
+*****
+- Es stehen integrierte **Holzvergaser-BHKW** zur Verfügung, die mit Holzhackschnitzeln oder Holzpellets betrieben werden können.
+
+![](./fig/SpannerHolzBHKW.png "Hackschnitzel-BHKW der Firma Spanner, heute Re²[^re2]. Abbildung: Spanner GmbH (nicht mehr verfügbar) mit ergänzter Beschriftung.")
+![](./fig/Burkhardt-V3.90-Materialfuss.jpg "Holzpelletvergaser mit BHKW der Firma Burkhardt[^bhd].")
+![](./fig/FroelingBHKW.png "Holzvergaser BHKW der Firma Fröling mit einer elektrischen Leistung von 46 bis 56 kW[^frl].")
+*****
+
+{{4}}
+*****
+Die Vergasung der Hackschnitzel oder Pellets erfolgt mittels **Pyrolyse**. Die Anlagen werden meist im Wirbelschichtverfahren durchströmt.
+
+1. Die Vergasung setzt bei einer Temperatur von etwa 200 °C ein. 
+2. Bei 500 °C werden auch die weniger flüchtigen Stoffe wie Teer zersetzt. 
+3. Unter Luftzufuhr wird ein Teil der Produkte verbrannt. Die Temperatur steigt auf 1200 °C.
+4. Der Wasserdampf aus der Restfeuchte des Holzes bildet mit dem Kohlendioxid aus der Verbrennung Wasserstoff und Kohlenmonoxid. 
+5. Danach wird das Gas gekühlt und gefiltert dem BHKW zugeführt. 
+6. Filterstäube werden über eine Schleuse nach außen gefördert.
+*****
+
+[^re2]: [https://re2.energy/de/kwk-anlagen/uebersicht-kwk-anlagen](https://re2.energy/de/kwk-anlagen/uebersicht-kwk-anlagen) 
+[^bhd]: [https://burkhardt-gruppe.de/de/energietechnik/kwk-mit-holz/](https://burkhardt-gruppe.de/de/energietechnik/kwk-mit-holz/)
+[^frl]:[https://www.froeling.com/de-de/produkte/waerme-und-strom/](https://www.froeling.com/de-de/produkte/waerme-und-strom/)
+
+#### Technische Herausforderungen
+
+Der Einsatz biogener Brennstoffe in KWK-Anlagen bringt gegenüber dem Erdgasbetrieb spezifische technische Anforderungen mit sich. Die folgende Übersicht fasst die wichtigsten Aspekte zusammen:
+
+{{1}}
+*****
+**Gasqualität und Gasaufbereitung:**
+
+Biogas enthält neben Methan signifikante Anteile an CO₂, Wasserdampf und Spurengasen. Besonders problematisch ist **Schwefelwasserstoff (H₂S)**, der in Konzentrationen von 100–5.000 ppm vorliegen kann. H₂S ist korrosiv und bildet bei der Verbrennung Schwefeldioxid (SO₂). Eine **Gasreinigung** (Entschwefelung) ist daher obligatorisch, um Motorschäden und erhöhte Abgasemissionen zu vermeiden. Gängige Verfahren sind die biologische Entschwefelung (Lufteindosierung in den Fermenter), die adsorptive Entschwefelung (Aktivkohle) und die Gaswäsche.[^fnr_bgas]
+
+Der niedrigere Methangehalt im Vergleich zu Erdgas führt zu einem **geringeren volumetrischen Heizwert**. Dies bedeutet, dass für die gleiche Brennstoffleistung ein größerer Volumenstrom durch den Motor geführt werden muss, was Anpassungen an der Gemischbildung und der Motorsteuerung erfordert.
+*****
+
+{{2}}
+*****
+**Korrosion und Verschleiß:**
+
+Neben H₂S können auch **Siloxane** (siliziumorganische Verbindungen, insbesondere bei Klärgas und Deponiegas) erhebliche Schäden verursachen.[^fnr_bgas] Siloxane verbrennen zu Siliziumdioxid (SiO₂), das sich als harte Ablagerung auf Kolben, Ventilen und Zylinderköpfen niederschlägt und zu erhöhtem Verschleiß führt. Eine Siloxanentfernung durch Aktivkohleadsorption ist bei entsprechenden Gasquellen unerlässlich.
+
+Bei festen Biobrennstoffen ist die **Hochtemperaturkorrosion** im Dampferzeuger eine zentrale Herausforderung. Insbesondere Stroh und andere halmgutartige Brennstoffe enthalten hohe Kalium- und Chlorgehalte, die bei der Verbrennung Alkalichloride bilden. Diese verursachen Belagsbildung und Korrosion an den Wärmetauscherflächen des Dampferzeugers.
+*****
+
+{{3}}
+*****
+**Emissionen:**
+
+Die Verbrennung biogener Brennstoffe erzeugt neben CO₂ und Wasser auch **Stickoxide (NOₓ)**, **Kohlenmonoxid (CO)** und – je nach Brennstoff – **Staub und Feinstaub** (insbesondere bei Feststoffen). Die Emissionsgrenzwerte der TA Luft und der 44. BImSchV gelten unabhängig vom Brennstoff. Biogasmotoren erfordern häufig eine **Abgasnachbehandlung** (Oxidationskatalysator, SCR-Katalysator), um die Grenzwerte einzuhalten.
+
+Formaldehyd (HCHO) ist ein spezifisches Emissionsproblem von Biogasmotoren, das durch den Formaldehydgehalt im Rohgas und durch unvollständige Verbrennung entsteht. Seit der Verschärfung der Grenzwerte durch die 44. BImSchV ist eine Formaldehydminderung (z. B. durch Oxidationskatalysatoren) in vielen Anlagen erforderlich.
+*****
+
+{{4}}
+*****
+**Zusammenfassung der technischen Herausforderungen:**
+
+| Herausforderung           | Biogene Brennstoffe | Gegenmaßnahme                             |
+|---------------------------|---------------------|-------------------------------------------|
+| Schwefelwasserstoff (H₂S) | Biogas, Klärgas     | Entschwefelung (biologisch, adsorptiv)    |
+| Siloxane                  | Klärgas, Deponiegas | Aktivkohleadsorption                      |
+| Niedriger Heizwert        | Biogas, Holzgas     | Anpassung Gemischbildung, Motorregelung   |
+| Hochtemperaturkorrosion   | Stroh, Halmgut      | Werkstoffwahl, niedrige Dampftemperaturen |
+| Formaldehydemissionen     | Biogasmotoren       | Oxidationskatalysator                     |
+| Staub und Feinstaub       | Holz, Stroh         | Elektrofilter, Gewebefilter               |
+*****
+
+[^fnr_bgas]: [FNR Leitfaden Biogasaufbereitung und -einspeisung](https://mediathek.fnr.de/leitfaden-biogasaufbereitung-und-einspeisung.html)
+
+#### Biogasanlagen in Deutschland
+
+Das BHKW mit Gasmotor ist mit großem Abstand die dominierende Technologie für die Verstromung von Biogas in Deutschland. Nach Angaben der Fachagentur Nachwachsende Rohstoffe (FNR) waren 2025 in Deutschland rund 8 300 Biogasanlagen in Betrieb, deren Biomethanproduktion zu etwa 70 % in BHKW zur Stromerzeugung eingesetzt wird.[^fnr_basisd]
+
+![](./fig/fnr_biogasstandorte.png "Stromerzeugungskapazität aus Biogas[^fnr_basisd].")
+![](./fig/fnr_biomethanvermarktung.png "Verwendung von Biomethan.[^fnr_basisd]")
+
+[^fnr_basisd]: [FNR Basisdaten Bioenergie.](https://mediathek.fnr.de/basisdaten-bioenergie.html)
+
+#### Ökologische Herausforderungen
+
+Wegen ihres **geschlossenen Kohlenstoffkreislaufs** gelten biogene Brennstoffe zunächst als treibhausgasneutral. Folgende Ursachen führen jedoch zu Treibhausgasemissionen:
+
+- Verbrauch von Diesel für landwirtschaftliche Maschinen
+- Energieaufwand für die Herstellung von Dünge- und Pflanzenschutzmitteln
+- Lachgasemissionen infolge stickstoffhaltiger Dünger
+- Methanemissionen durch die Gülle- und Mistlagerung, Gärrestelagerung und Undichtigkeiten von Biogasanlagen
+- Indirect Land Use Change Effect (ILUC)
+
+{{1}}
+*****
+Ohne ILUC ergeben sich nach IFEU[^ifeu_2016] im Vergleich zu zwei anderen Quellen je nach Einsatzstoff folgende Treibhausgasemissionen (in g CO₂-Äquivalent pro MJ):
+
+| Einsatzstoff | BioEm | JRC2014 | GEMIS |
+|--------------|-------|---------|-------|
+| Mais         | 29.5  | 22.4    | 31.5  |
+| Gülle        | 11.9  | 7.2     | 9.5   |
+| Bioabfall    | 14.0  | 8.7     | 4.5   |
+
+Zum Vergleich: Die direkten, heizwertbezogenen Emissionen von Erdgas (ohne Vorkette) betragen 55.6 g CO₂-Äquivalent pro MJ[^uba_thg_org].
+*****
+
+{{2}}
+Werden auf Flächen, die zuvor für die Produktion von **Nahrungs- oder Futtermitteln** verwendet wurden, für den Anbau von Energiepflanzen genutzt, so kann bei unveränderter Nachfrage davon ausgegangen werden, dass landwirtschaftliche Flächen im globalen Kontext ausgedehnt werden. Geschieht das in Gebieten mit hohem Kohlenstoffbestand wie Wäldern, Feuchtgebieten oder Mooren, so können zusätzliche Treibhausgasemissionen entstehen. Man spricht vom **Indirect Land Use Change Effect (ILUC)**.
+
+{{3}}
+*****
+Nach EU Richtlinie 2018/2001, Anhang VIII[^eu_2018_2001], sind die folgenden Emissionen (g CO₂-Äquivalent pro MJ) für den ILUC anzusetzen:
+
+| Rohstoffgruppe                        | Mittelwert | Bandbreite |
+|---------------------------------------|------------|------------|
+| Kulturpflanzen mit hohem Stärkegehalt | 12         | 8 bis 16   |
+| Zuckerpflanzen                        | 13         | 4 bis 17   |
+| Ölpflanzen                            | 55         | 33 bis 66  |
+
+*****
+
+[^ifeu_2016]: Aktualisierung der Eingangsdaten und Emissionsbilanzen wesentlicher biogener Energienutzungspfade (BioEm). [https://www.ifeu.de/projekt/bioem-aktualisierung-der-emissionsbilanzen-von-bioenergie/](https://www.ifeu.de/projekt/bioem-aktualisierung-der-emissionsbilanzen-von-bioenergie/)
+[^uba_thg_org]: [https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/emissionsfaktoren-zur-treibhausgasbilanzierung-von](https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/emissionsfaktoren-zur-treibhausgasbilanzierung-von)
+[^eu_2018_2001]: EU Richtlinie 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen. Anhang VIII. [http://data.europa.eu/eli/dir/2018/2001/oj](http://data.europa.eu/eli/dir/2018/2001/oj)
+
+### 2.3 Regenerative Stromerzeugung
 
 Regenerative Energiequellen nutzen Solarstrahlung, Wind, Wasserkraft, Biomasse, Erdwärme, Wellenkraft oder den Tidehub.
 
@@ -464,6 +657,89 @@ Wichtige Prüfverfahren umfassen
 - Thermografie (Erkennung von Hot Spots), 
 - Leistungsmessung am Flasher und Langzeit-Degradationstests. Typische Degradationsraten liegen bei 0,3–0,5 % Leistungsverlust pro Jahr.
 
+
+#### Solarthermie
+
+Die **Solarthermie** (*Concentrating Solar Power*, *CSP*) nutzt 
+
+{{1}}
+- **konzentrierte Solarstrahlung** zur Erzeugung von Hochtemperaturwärme, die über einen 
+{{2}}
+- **konventionellen thermischen Kreisprozess** einen Generator antreibt. 
+{{3}}
+- CSP-Kraftwerke benötigen einen hohen Anteil an **Direktnormalstrahlung** (*DNI*, *Direct Normal Irradiance*) und sind daher 
+{{4}}
+- eher in Regionen mit hoher Sonneneinstrahlung sinnvoll – typischerweise im **Sonnengürtel zwischen dem 15. und 40. Breitengrad**.
+{{5}}
+- Im Gegensatz zur Kombination PV – Wärmepumpe, kann die CSP auch **Hochtemperatur-Prozesswärme** liefern.
+{{6}}
+- Interessant ist die Technologie auch im **Verbundeinsatz** (Hybridbetrieb), z. B. mit biogenen Brennstoffen.
+
+##### Konzentrationsprinzipien
+
+CSP-Technologien lassen sich nach der Art der optischen Konzentration in 
+
+- **linienfokussierende** (Parabolrinnen, Fresnel-Kollektoren) und 
+- **punktfokussierende** (Heliostaten, Parabolspiegel) Systeme einteilen.
+
+![](./fig/elkelawy2025.png "CSP Technologien nach Elkelawy[^elkelawy2025].")
+
+{{1}}
+*****
+**Parabolrinnenkraftwerke** sind die am weitesten verbreitete CSP-Technologie. Parabolisch gekrümmte Spiegel fokussieren die Strahlung auf ein **Absorberrohr** in der Brennlinie, durch das ein Wärmeträgermedium (Thermalöl bei ca. 400 °C oder Salzschmelze bei bis zu 560 °C) strömt. Die Spiegel werden einachsig der Sonne nachgeführt.
+
+Die weltweit ersten kommerziellen Großanlagen waren die **SEGS-Kraftwerke** (*Solar Energy Generating Systems*) in der Mojave-Wüste bei Daggett/Kramer Junction, Kalifornien (1985–1991, insgesamt 354 MW).
+*****
+
+{{2}}
+**Fresnel-Kollektoren** verwenden Reihen flacher, leicht geneigter Spiegel, die das Sonnenlicht auf ein feststehend montiertes Absorberrohr oberhalb der Spiegelebene fokussieren. Der Aufbau ist konstruktiv einfacher und kostengünstiger als bei Parabolrinnen, erreicht aber geringere Konzentrationsfaktoren und Temperaturen.
+
+{{3}}
+**Solarturmkraftwerke** verwenden ein Feld von einzeln nachgeführten Spiegeln (**Heliostaten**), die das Sonnenlicht auf einen zentralen **Receiver** an der Spitze eines Turms fokussieren. Die Konzentrationsfaktoren sind sehr hoch (bis über 1.000 Sonnen), wodurch Temperaturen von 600–1.000 °C erreicht werden. Als Wärmeträger dienen Salzschmelzen, Luft oder Keramikpartikel.
+
+{{4}}
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Gemasolar_Thermosolar_Plant_1.jpg/1280px-Gemasolar_Thermosolar_Plant_1.jpg "The Gemasolar power plant in 2021 (Foto: Wikimedia contributor kallerna.)")
+Ein Beispiel ist **Gemasolar** bei Sevilla, Spanien (20 MW, in Betrieb seit 2011), das mit einem Salzschmelze-Speicher von 15 Stunden Kapazität auch nachts und bei Bewölkung Strom erzeugen kann. Das Projekt **Andasol** in der Provinz Granada, Spanien (3 × 50 MW Parabolrinne, 2008–2011) war eines der ersten europäischen CSP-Großkraftwerke mit thermischem Speicher (ca. 7,5 Stunden).
+
+{{5}}
+**Dish-Stirling-Systeme** bestehen aus einem parabolischen Konzentrator, der das Sonnenlicht auf einen Brennpunkt fokussiert, in dem ein **Stirlingmotor** mit angekoppeltem Generator sitzt. Sie erreichen die höchsten solaren Wirkungsgrade (bis ca. 30 %), konnten sich wegen hoher spezifischer Kosten und kleiner Leistungen (10–50 kW pro Einheit) bisher aber nicht durchsetzen.
+
+[^elkelawy2025]: Elkelawy, M., El-Ashmawy, W. M., & Ahmed, S. M. (2025). State of the art in concentrated solar power: latest technological advancements and innovations in efficiency and energy storage. Pharos Engineering Science Journal, 1(1), 17-28. [https://doi.org/10.21608/pesj.2025.344983.1007](https://doi.org/10.21608/pesj.2025.344983.1007)
+
+[^alami2025]: Alami, A. H., Olabi, A. G., Mdallal, A., Rezk, A., Radwan, A., Rahman, S. M. A., ... & Abdelkareem, M. A. (2023). Concentrating solar power (CSP) technologies: Status and analysis. International Journal of Thermofluids, 18, 100340. [https://doi.org/10.1016/j.ijft.2023.100340](https://doi.org/10.1016/j.ijft.2023.100340)
+
+##### Thermische Energiespeicherung
+
+Ein Vorteil von CSP-Kraftwerken gegenüber der Photovoltaik ist die Möglichkeit der **thermischen Energiespeicherung** (*Thermal Energy Storage*, *TES*). 
+
+{{1}}
+- Die konzentrierte Solarwärme wird in einem Speichermedium (typischerweise eine **Salzschmelze** aus 60 % Natriumnitrat und 40 % Kaliumnitrat) zwischengespeichert und kann bei Bedarf – auch nach Sonnenuntergang – zur Dampferzeugung genutzt werden. 
+
+{{2}}
+- Typische Speicherkapazitäten ermöglichen einen Betrieb **über 6–15 Stunden** ohne Sonneneinstrahlung. Damit können CSP-Kraftwerke im Gegensatz zu PV-Anlagen **gesicherte Leistung** bereitstellen.
+
+##### Kenndaten und Einordnung
+
+<!-- data-type="none" -->
+| Technologie   | Konzentration | Temperatur   | Wirkungsgrad (solar-el.) | Speicher           |
+|---------------|---------------|--------------|--------------------------|--------------------|
+| Parabolrinne  | 70–100 ×      | 300–400 °C   | 14–18 %                  | Salzschmelze       |
+| Fresnel       | 30–50 ×       | 250–400 °C   | 10–15 %                  | Salzschmelze       |
+| Solarturm     | 500–1.000+ ×  | 600–1.000 °C | 15–25 %                  | Salzschmelze, Luft |
+| Dish-Stirling | 1.000–3.000 × | 700–900 °C   | 20–30 %                  | nicht üblich       |
+
+{{1}}
+*****
+Die **installierte CSP-Leistung weltweit** liegt bei etwa 7 GW (Stand 2024[^irena_tech]), davon ein Großteil in Spanien, den USA, Marokko, Südafrika und China.
+
+![](./fig/irena_csp_trend.png "Weltweit installierte CSP Leistung.")
+*****
+
+{{2}}
+![](./fig/irena_lcoe.png "Stromgestehungskosten nach IRENA[^irena_lcoe].")
+
+[^irena_tech]:[https://www.irena.org/Energy-Transition/Technology/Solar-energy](https://www.irena.org/Energy-Transition/Technology/Solar-energy)
+[^irena_lcoe]:[https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024](https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024)
 
 #### Windkraft
 ##### Windsysteme
@@ -1326,7 +1602,67 @@ Tendenziell führt der Ausbau regenerativer Stromerzeugung tendenziell zu höher
 
 [^schill2014]: Schill, Wolf-Peter. "Residual load, renewable surplus generation and storage requirements in Germany." Energy Policy 73 (2014): 65-79.
 
-### 2.3 Drehstromnetz und Netzebenen
+### 2.4 Kernenergie
+
+Das Thema Kernenergie wird nur angerissen, da sie in Microgrids eher geringe Bedeutung haben wird.
+
+#### Kernspaltung
+
+Die Nutzung der Kernenergie zur Stromproduktion beruht auf der Spaltung schwerer Nuklide mit langsamen Neutronen. Dominant ist die Spaltung des Uranisotops $\text{U}^{235}$.
+
+``` ascii Beispiel für eine Kernspaltung.
+                            
+                            
+                                              _
+                                             (_) " $\text{Ba}^{139}$ "
+                                              
+                                             ^
+                                  * n       /
+                                   \       /               
+                                    \     /                
+                                     \   / 
+                                     .-. 
+    n *-------------------------->  (   ) " $\text{U}^{235}$ " -----------> 200 MeV
+                                     '-'
+                                     /   \
+                                    /     \
+                                   /       \               
+                                  * n       \              
+                                             v
+                                              _
+                                             (_) " $\text{Kr}^{95}$ "
+   
+```
+
+{{1}}
+*****
+* Entwicklung:
+
+  - erste Generation: Beweis der Funktionsfähigkeit (Prototypen)
+
+  - zweite Generation (ab etwa 1965): Nachweis der Sicherheit und Wirtschaftlichkeit
+
+  - dritte Generation (ab etwa 1990): Erhöhte Sicherheit und Lebensdauer
+
+  - vierte Generation (frühestens ab 2030, eher später): Erhöhte (inhärente?) Sicherheit, höhere Wirtschaftlichkeit und bessere Brennstoffausnutzung 
+*****
+
+{{2}}
+* [Karte mit über 800 Kernreaktoren weltweit. Etwa 60 Reaktoren werden gerade gebaut.](https://www.worldnuclearreport.org/reactors.html)
+  
+#### Kernfusion
+
+![](./fig/fusion.png "Die Fusionsreaktion. Die notwendige Plasmatemperatur von etwa 150 Mio. Kelvin ist höher als auf der Sonne, dafür kann der Druck niedriger gewählt werden.")
+In allen leuchtenden Sternen **fusionieren Wasserstoffisotope exotherm zu Helium**. Diese Reaktion technisch nutzbar zu machen, ist Ziel der weltweiten Fusionsforschung. Das größte Forschungsprojekt ist der International Thermonuclear Experimental Reactor (ITER) in Frankreich, der sich gerade im Bau befindet.
+
+{{1}}
+[Fusion Device Information System der International Atomic Energy Agency – Karte mit weltweit 162 Fusionseinrichtungen](https://nucleus.iaea.org/sites/fusionportal/Pages/FusDIS.aspx)
+
+{{2}}
+![](https://www.iter.org/sites/default/files/media/2024-09/eu_vv5_cleaning.jpg "Im September 2024 wird das erste von fünf europäischen Segmenten für den Vakuum-Ring des ITER Projekts fertig. Die Komponenten für den 500 MW Tokamak Reaktor werden weltweit produziert.")
+![](https://www.ipp.mpg.de/5440366/original-1725873379.webp?t=eyJ3aWR0aCI6MjgwMCwiZmlsZV9leHRlbnNpb24iOiJ3ZWJwIiwib2JqX2lkIjo1NDQwMzY2fQ%3D%3D--0f45e09f3f6363737848fcf3b89b58fa6a24b621 "Wendelstein 7-X, Foto: Max-Planck-Institut für Plasmaphysik, Jan Hosan")
+
+### 2.5 Drehstromnetz und Netzebenen
 
 #### Grundprinzip Drehstrom
 
@@ -1366,6 +1702,7 @@ Hohe Spannungen sind allerdings **schwer zu schalten und zu isolieren** weshalb 
 {{2}}
 *****
 Das deutsche Stromnetz ist daher hierarchisch in **Spannungsebenen** gegliedert. 
+
 ``` ascii Netzebenen des deutschen Stromnetzes.
                                                                     
        +-------------------------------------------------------+         
@@ -1677,7 +2014,7 @@ let option = {
 >
 > Das **Leistungsdreieck** fasst diese Beziehungen zusammen:
 >
-> ``` ascii "Leistungsdreieck im Drehstromnetz"
+> ``` ascii Leistungsdreieck im Drehstromnetz
 >                                                                     
 >                      S (Scheinleistung, VA)                         
 >                     /|                                              
@@ -1742,7 +2079,7 @@ Ein technisches Problem der HGÜ ist das **Schalten unter Last**:
 - Für Punkt-zu-Punkt-Verbindungen wird das Problem umgangen, indem die Konverterstationen die Leistung herunterregeln, bevor geschaltet wird oder die Wechselstromseite geschaltet wird.
 *****
 
-### 2.4 Systemführung und Netzstabilität
+### 2.6 Systemführung und Netzstabilität
 
 Die **Systemführung** umfasst alle Maßnahmen, die notwendig sind, um den sicheren und stabilen Betrieb des Stromnetzes zu gewährleisten. Zwei zentrale Regelgrößen stehen dabei im Mittelpunkt: 
 
@@ -1751,45 +2088,57 @@ Die **Systemführung** umfasst alle Maßnahmen, die notwendig sind, um den siche
 
 #### Frequenzhaltung
 
-Die Netzfrequenz ist ein unmittelbarer Indikator für das Gleichgewicht zwischen eingespeister und entnommener Leistung im Verbundnetz. Wird mehr Leistung entnommen als eingespeist, sinkt die Frequenz; wird mehr eingespeist als entnommen, steigt sie. Die zulässige Abweichung beträgt im Normalbetrieb nur ±0,2 Hz – ein extrem enges Band angesichts eines Netzes mit hunderten Gigawatt Last.
+Die Netzfrequenz ist ein unmittelbarer Indikator für das Gleichgewicht zwischen eingespeister und entnommener Leistung im Verbundnetz. 
 
-Die Frequenzhaltung erfolgt in mehreren zeitlich gestaffelten Stufen:
+- Wird mehr Leistung entnommen als eingespeist, sinkt die Frequenz; 
+- wird mehr eingespeist als entnommen, steigt sie. 
+- Die zulässige Abweichung beträgt im Normalbetrieb nur ±0,2 Hz.
 
-``` ascii Zeitliche Staffelung der Frequenzregelung
-                                                                    
-  Leistung ^                                                        
-           |                                                        
-           |  Momentan-  Primär-    Sekundär-     Tertiär-          
-           |  reserve    regelung   regelung      regelung          
-           |                                                        
-           |  |<-->|                                                 
-           |    |<------>|                                           
-           |              |<------------>|                           
-           |                              |<--------------->|       
-           +--+---+------+---------+-----+----------+------+--->    
-           0  0,5  5     30        5     15         60     min      
-              s    s     s        min    min        min              
-```
+{{1}}
+*****
+Die Frequenzhaltung erfolgt in mehreren zeitlich gestaffelten Stufen mit Hilfe von Regelleistungsprodukten:
 
+![](./fig/PrimSekTertRegelung.png "Abrufschema der verschiedenen Regelleistungsprodukte.")
+*****
+
+{{2}}
+*****
 **Momentanreserve (*Inertia*):**
 
-In den ersten Sekunden nach einer Störung reagiert das System rein physikalisch: Die in den rotierenden Massen der Synchrongeneratoren (Turbinen, Generatoren) gespeicherte kinetische Energie wird freigesetzt oder aufgenommen. Diese **Schwungmasse** (*Inertia*) bremst die Frequenzänderung und gibt den Regelungssystemen Zeit, einzugreifen. Die in einer rotierenden Masse gespeicherte kinetische Energie beträgt:
+Noch vor den Regelleistungsprodukten greift die **Momentanreserve** als inhärente physikalische Reaktion realer Schwungmasse (Generatorläufer) oder sythetischer Schwungmasse (Wechselrichter) auf Störungen der Energiebilanz. Die Momentanreserve **reduziert Frequenzschwankungstransienten** und wird seit 2026 [als Produkt ausgeschrieben](https://www.netztransparenz.de/de-de/Systemdienstleistungen/Frequenzhaltung/Marktgest%C3%BCtzte-Beschaffung-von-Momentanreserve).
+
+![](./fig/Momentanreserve.png "Auswirkungen der Massenträgheit auf Störungen der Energiebilanz (schematisch, beispielhaft).")
+*****
+
+{{3}}
+*****
+Die in einer rotierenden Masse gespeicherte kinetische Energie beträgt:
 
 $$E_{kin} = \frac{1}{2} \cdot J \cdot \omega^2$$
 
 mit dem Trägheitsmoment $J$ und der Winkelgeschwindigkeit $\omega = 2\pi f$. Wenn die Frequenz sinkt (z. B. weil ein Kraftwerk ausfällt), wird kinetische Energie aus den Rotoren in das Netz eingespeist – die Generatoren werden langsamer, aber sie stützen dabei die Frequenz.
+*****
 
+{{4}}
+*****
 **Primärregelung (*Frequency Containment Reserve*, *FCR*):**
 
 Innerhalb von 30 Sekunden muss die Primärregelung aktiviert sein. Alle am Primärregelmarkt teilnehmenden Kraftwerke und Speicher ändern automatisch ihre Leistung proportional zur Frequenzabweichung (Statik-Kennlinie). Die Primärregelung stabilisiert die Frequenz, bringt sie aber nicht auf den Sollwert zurück – es bleibt eine stationäre Abweichung.
+*****
 
+{{5}}
+*****
 **Sekundärregelung (*Automatic Frequency Restoration Reserve*, *aFRR*):**
 
 Die Sekundärregelung wird vom Übertragungsnetzbetreiber automatisch über einen zentralen Regler aktiviert. Sie gleicht die verbleibende Frequenzabweichung innerhalb von 5–15 Minuten vollständig aus und löst die Primärregelung ab.
+*****
 
+{{6}}
+*****
 **Tertiärregelung / Minutenreserve (*Manual Frequency Restoration Reserve*, *mFRR*):**
 
 Die Minutenreserve wird manuell aktiviert und löst die Sekundärregelung ab. Sie steht innerhalb von 15 Minuten zur Verfügung und wird bei länger anhaltenden Leistungsungleichgewichten eingesetzt.
+*****
 
 #### Spannungshaltung
 
@@ -1834,9 +2183,6 @@ Weicht die tatsächliche Bilanz von der prognostizierten ab, muss der BKV **Ausg
 {{4}}
 - **Betriebsführung:** Einsatzplanung, Engpassmanagement, Redispatch.
 
-{{5}}
-- **Momentanreserve:** Energiespeicher z. B. aus Massenträgheiten, die Zeitkonstanten von Frequenzantworten des Netzes erhöhen. Nicht zu verwechseln mit **Primärregelleistung**. 
-
 #### Energiewende und Systemstabilität
 
 Die Energiewende verändert die Systemführung:
@@ -1870,6 +2216,8 @@ Die Momentanreserve eines Synchrongenerators basiert auf seiner rotierenden Mass
 Modul 2 hat die technische Seite des Stromversorgungssystems behandelt – von der Erzeugung über den Transport bis zur Systemführung. Die wichtigsten Erkenntnisse:
 
 - **Konventionelle Kraftwerke** liefern gesicherte Leistung und Systemdienstleistungen, werden aber zunehmend durch erneuerbare Energien und Speicher ersetzt. GuD-Kraftwerke und KWK-Anlagen bleiben als flexible Ergänzung relevant.
+
+- **Biogene Brennstoffe** in gasförmiger, flüssiger und fester Form stehen zur Verfügung. Je nach Herkunft (Rest- und Abfallstoffe oder Energiepflanzen) müssen diese aus ökologischer Sicht unterschiedlich bewertet werden.
 
 - **Photovoltaik und Windkraft** sind die Zugpferde der Energiewende, stellen das System aber vor Herausforderungen: Residuallastschwankungen, Überschüsse und das *Inertia*-Problem.
 

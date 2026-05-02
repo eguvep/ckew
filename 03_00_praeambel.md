@@ -1,8 +1,8 @@
 <!--
 author:    Peter Vennemann
 email:     vennemann@fh-muenster.de
-version:   0.2.0
-date:      29.04.2026
+version:   0.3.0
+date:      02.04.2026
 language:  de
 attribute: License: [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 narrator:  Deutsch Female
@@ -38,15 +38,20 @@ icon:      ./fig/icon.svg
 
 Willkommen!
 
-Die Energieversorgung, und in besonderem Maß die Stromversorgung, ist Lebensnerv der modernen Gesellschaft, ohne die zivilisiertes Leben nicht mehr vorstellbar ist.
+Die Energieversorgung, und in besonderem Maß die **Stromversorgung**, ist Lebensnerv der modernen Gesellschaft, ohne die zivilisiertes Leben nicht mehr vorstellbar ist.
 
 ![](./fig/logo.svg)
 
-In diesem Kurs verstehen wir die wesentlichen physikalischen, thermodynamischen, technischen und wirtschaftlichen Grundlagen des Stromversorgungssystems. Wir werden aktuelle Entwicklungen einordnen und künftige Entwicklungen bewerten können.
+{{1}}
+*****
+In diesem Kurs verstehen wir die wesentlichen physikalischen, thermodynamischen, technischen und wirtschaftlichen Grundlagen unserer Energieversorgung mit Fokus auf das Stromversorgungssystem. Wir werden aktuelle Entwicklungen einordnen und künftige Entwicklungen bewerten können.
+
+Den Schwerpunkt bilden **konzeptionell dauerhafte** Grundlagen: ökonomische Prinzipien, Marktmechanismen, energiepolitische Rahmenbedingungen und die Struktur zentraler Energiemärkte. Tagesaktuelle Entwicklungen werden anhand dieser Konzepte bewertbar und Implikationen, z. B. für Siemens Produkte, ableitbar.
 
 [PDF-Version des Kursmaterials herunterladen](...)
+*****
 
-{{1}}
+{{2}}
 *****
 **Was sind Ihre konkreten Erwartungen an diese Veranstaltung?**
 
@@ -54,32 +59,46 @@ In diesem Kurs verstehen wir die wesentlichen physikalischen, thermodynamischen,
 
 *****
 
-{{2}}
+{{3}}
+*****
+**Anlass**
+
+Unsere Energieversorgung wird **elektrisch dominiert**, **vernetzt** und **bidirektional**. Die Komponenten
+
+- beeinflussen sich gegenseitig,
+- erfordern ständig Entscheidungen und
+- bieten permanent Optimierungspotenzial.
+
+![](./fig/rm_esym_traditionell.svg "Vor der Transformation waren Energiesysteme stark in Sparten oder Sektoren getrennt. Fossile Energiequellen dominierten. Optimierungsgrößen waren monetärer Art.")
+![](./fig/rm_esym_transformiert.svg "Transformierte Energiesysteme sind stark vernetzt, regenerativ und vorwiegend elektrisch.")
+*****
+
+{{4}}
+Die Entwicklung **zentraler Regelkomponenten** erfordert ein Grundverständnis der Eigenschaften der beteiligten Technologien.
+
+{{5}}
 *****
 **Geplante Lernziele:**
 
 - physikalische Begriffe wie Energie, Arbeit, Exergie, Entropie, Leistung, Wirkungsgrad und thermodynamische Grenzen korrekt erklären und Größenordnungen einordnen
 *****
 
-{{3}}
+{{6}}
 - wichtige Stromerzeugungstechnologien – konventionell und regenerativ, Vor- und Nachteile kennen
 
-{{4}}
+{{7}}
 - Aufbau und die Funktionsweise des deutschen Stromversorgungssystems (Erzeugung, Transport, Verteilung, Speicherung) beschreiben
 
-{{5}}
+{{8}}
 - Funktionsweise der wichtigsten Energiemärkte (Spotmarkt, Terminmarkt, Regelenergiemarkt) und energiewirtschaftlicher Konzepte (*Merit-Order*, *LCOE*, Grenzkostenprinzip, Emissionshandel) verstehen
 
-{{6}}
+{{9}}
 - wichtige Speichertechnologien (Pumpspeicher, Druckluftspeicher, Batteriespeicher, Wasserstoff, *Power-to-X*, Carnot-Batterie) beschreiben und typische Einsatzbereiche ableiten
 
-{{7}}
+{{10}}
 - Zukunftsthemen wie Sektorkopplung, Dezentralisierung, *Demand-Side-Management*, *Energy Sharing* und den Einsatz von KI im Energiesystem diskutieren
 
-{{8}}
-Den Schwerpunkt bilden **konzeptionell dauerhafte** Grundlagen: ökonomische Prinzipien, Marktmechanismen, energiepolitische Rahmenbedingungen und die Struktur zentraler Energiemärkte. Tagesaktuelle Entwicklungen werden anhand dieser Konzepte bewertbar und Implikationen, z. B. für Siemens Produkte, ableitbar.
-
-{{9}}
+{{11}}
 *****
 **Zeitplan:**
 

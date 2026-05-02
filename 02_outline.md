@@ -134,10 +134,15 @@ Geplante Interaktivität:
 - Tabelle: Vergleich der Technologien nach Wirkungsgrad, CO₂-Emissionen, Regelbarkeit.
 - Verständnisfragen (Single- oder Multiple-Choice).
 
-### 2.2 Regenerative Stromerzeugung
+### 2.2 Biogene Brennstoffe
+Fokus:
+  Einteilung, Technische und Ökologische Herausforderungen
+  
+### 2.3 Regenerative Stromerzeugung
 
 Fokus:
 - Photovoltaik (*PV*): Arten (Dach-, Freiflächen-, Agri-PV, Funktionsprinzip, Verschaltung, Umrichtertechnik, MPP-Tracking, Bypassdioden, Systemaufbau, typische Erträge, Flächenbedarf.
+- Solarthermie: Arten (Concentrating Solar Power, Solarturmkraftwerke, Projekte (Dagget, Andasol, …)
 - Windkraft (onshore / offshore): Funktionsprinzip, Aerodynamik, Bauteile und Materialien, Standortfaktoren, Volllaststunden, Ertragsberechnung.
 - Wasserkraft, Biomasse, Geothermie: Kurzüberblick, auch Fischschutz als aktuelle Aufgabe.
 - Volatilität und Systemintegration: Herausforderungen durch schwankende Einspeisung
@@ -148,8 +153,11 @@ Geplante Interaktivität:
   (Python-Code-Zelle).
 - Diskussionsimpuls: „Was passiert mit dem Stromnetz, wenn der Wind nicht weht und
   die Sonne nicht scheint – und gleichzeitig viele Kraftwerke abgeschaltet sind?"
+### 2.4 Kernenregie
 
-### 2.3 Drehstromnetz und Netzebenen
+Fokus: Kernspaltung, Kernfusion (sehr kurz, nur eine Übersicht)
+
+### 2.5 Drehstromnetz und Netzebenen
 
 Fokus:
 - Grundprinzip Drehstrom (qualitativ; technische Details im Exkurs).
@@ -170,7 +178,7 @@ Geplante Interaktivität:
 >
 > Geplante Interaktivität: Berechnungsaufgabe zur Blindleistungskompensation.
 
-### 2.4 Systemführung und Netzstabilität
+### 2.6 Systemführung und Netzstabilität
 
 Fokus:
 - Frequenz und Spannung als zentrale Regelgrößen des Stromnetzes.
@@ -367,41 +375,7 @@ Geplante Interaktivität:
 
 ---
 
-## Modul 5: Zukunftsthemen der Energiewende
-
-> **Block 5 – Tag 2, Nachmittag vor der Kaffeepause, (ca. 60 Minuten)**
-
-Kurzbeschreibung:
-- Überblick über zentrale Zukunftsthemen: Sektorkopplung, Dezentralisierung,
-  *Demand-Side-Management* (*DSM*), *Energy Sharing* und KI im Energiesystem.
-- Einordnung dieser Trends in den Kontext des Microgrid Controllers und
-  typischer Kundensegmente.
-
-Bezug zu Lernzielen:
-- Zukunftsthemen erklären und auf das eigene Produktfeld anwenden können.
-- Mögliche künftige Einsatzbereiche des Microgrid Controllers identifizieren und
-  argumentativ vertreten können.
-
-Geplante Aktivitäten:
-- Kompakter Lehrtext mit Grafiken und Fallbeispielen.
-- Diskussionsimpulse als Vorbereitung auf das Planspiel.
-- Abschluss-Quiz Modul 5.
-
-### 5.1 Sektorkopplung und Dekarbonisierung
-
-Fokus:
-- Begriff und Bedeutung der Sektorkopplung: Strom, Wärme, Verkehr, Industrie.
-- Elektrifizierung von Wärme (Wärmepumpen) und Mobilität (E-Mobilität):
-  Kurzüberblick, Lastprofile, Netzauswirkungen.
-- *All-Electric Society*: Potenziale und Herausforderungen.
-- Relevanz für Microgrid Controller: Steuerung von Wärmepumpen, Ladeinfrastruktur,
-  industriellen Lasten.
-
-Geplante Interaktivität:
-- Diskussionsimpuls: „Welche neuen Lasten und Flexibilitäten entstehen durch
-  Sektorkopplung bei unseren Industriekunden?"
-
-### 5.2 Dezentralisierung und neue Marktakteure
+### 4.5 Dezentralisierung und neue Marktakteure
 
 Fokus:
 - Trend zur Dezentralisierung: *Prosumer*, Bürgerenergiegemeinschaften,
@@ -417,7 +391,7 @@ Geplante Interaktivität:
 - Diskussionsimpuls: „Welche unserer Kundensegmente könnten von *Energy Sharing*
   oder *VPP*-Konzepten profitieren?"
 
-### 5.3 *Demand-Side-Management* und Flexibilität
+### 4.6 *Demand-Side-Management* und Flexibilität
 
 Fokus:
 - *Demand-Side-Management* (*DSM*): Lastverschiebung, Spitzenlastkappung (*Peak Shaving*),
@@ -433,7 +407,7 @@ Geplante Interaktivität:
 - Diskussionsimpuls: „Welche Flexibilitäten kann der Microgrid Controller bei einem
   typischen Industriekunden aktivieren?"
 
-### 5.4 KI und Digitalisierung im Energiesystem
+### 4.7 KI und Digitalisierung im Energiesystem
 
 Fokus:
 - Einsatzbereiche von KI im Energiesystem: Erzeugungsprognosen, Lastprognosen,
@@ -449,143 +423,4 @@ Geplante Interaktivität:
 
 ---
 
-## Modul 6: Planspiel und Abschluss
 
-> **Block 6 – Tag 2, Nachmittag, nach der Kaffeepause (ca. 60 Minuten)**
-
-Kurzbeschreibung:
-- Anwendung des erworbenen Wissens in einer praxisnahen Fallanalyse oder einem
-  Planspiel in Kleingruppen.
-- Umfassendes Abschluss-Quiz zur Lernkontrolle.
-- Kursabschluss mit Ausblick und Diskussion.
-
-Bezug zu Lernzielen:
-- Optimale Betriebsstrategie für einen Batteriespeicher in einem typischen
-  Anwendungsszenario entwickeln und begründen können (Synthese / Bewertung).
-- Mögliche künftige Einsatzbereiche des Microgrid Controllers auf Basis von
-  Systemkenntnissen und Markttrends identifizieren und argumentativ vertreten können.
-
-Geplante Aktivitäten:
-- Gruppenarbeit: Fallanalyse oder Planspiel (Kleingruppen à ca. 3–5 Personen).
-- Präsentation und Diskussion der Gruppenergebnisse im Plenum.
-- Abschluss-Quiz (umfassend, alle Module).
-- Abschlussdiskussion: offene Fragen, Ausblick, Feedback.
-
-### 6.1 Fallanalyse / Planspiel: Betriebsstrategie Batteriespeicher
-
-Fokus:
-- Szenario A (Energiepark): Optimale Betriebsstrategie für einen Großbatteriespeicher
-  in einem Energiepark (PV + Wind + Speicher) – Erlösoptimierung aus Spotmarkt und
-  Regelenergie.
-- Szenario B (produzierendes Unternehmen): Einsatz eines Batteriespeichers zur
-  Eigenverbrauchsoptimierung, *Peak Shaving* und ggf. Regelenergievermarktung bei
-  einem Industriekunden.
-
-> VORSCHLAG: Der Kursleiter wählt vorab eines der beiden Szenarien (oder bietet
-> beide parallel an, wenn die Gruppenstruktur es erlaubt). Zahlenwerte und
-> Rahmenbedingungen sollten vor dem Kurs konkretisiert und ggf. mit realen
-> Marktdaten unterlegt werden.
-
-Aufgabenstellung (Platzhalter):
-- Analysiere die gegebene Lastkurve und Marktsituation.
-- Entwickle eine optimale Betriebsstrategie für den Batteriespeicher.
-- Berechne den erwarteten wirtschaftlichen Vorteil (vereinfacht).
-- Identifiziere die Rolle des Microgrid Controllers im Szenario.
-- Präsentiere und begründe eure Strategie im Plenum (ca. 5 Minuten pro Gruppe).
-
-Geplante Interaktivität:
-- Bereitstellung von Musterdaten als Python-Code-Zelle oder Tabelle (Platzhalter:
-  Lastkurve, Spotpreise, Speicherparameter).
-- Optionale Visualisierung der Betriebsstrategie per Python-Plot.
-
-### 6.2 Abschluss-Quiz
-
-Fokus:
-- Umfassendes Quiz über alle Kursmodule (ca. 15–25 Fragen).
-- Typen: Multiple-Choice, Single-Choice, ggf. numerische Abfrage, Lückentext.
-- Keine Benotung; rein zur individuellen Lernkontrolle.
-- Kniffelige Fragen als Denkanstoß und Gesprächsanlass.
-
-Geplante Interaktivität:
-- LiaScript-natives Quiz mit automatischem Feedback.
-
-> OFFENER PUNKT: Umfang und konkrete Fragen des Abschluss-Quiz werden von Conrad
-> auf Basis der ausgearbeiteten Modulinhalte erstellt.
-
-### 6.3 Kursabschluss und Ausblick
-
-Fokus:
-- Zusammenfassung der zentralen Lerninhalte (kurzer Überblick).
-- Offene Diskussionsrunde: „Was nehmen wir mit? Welche Fragen bleiben offen?"
-- Ausblick: Wie entwickelt sich das Energiesystem in den nächsten 5–10 Jahren?
-  Welche Chancen und Risiken ergeben sich für Siemens und den Microgrid Controller?
-- Hinweis auf Quellen und weiterführende Literatur (→ Abschnitt Quellen).
-
-Geplante Interaktivität:
-- Offene Reflexionsfrage als Abschluss (kein Quiz; Diskussion im Plenum).
-
----
-
-## Quellen und weiterführende Literatur
-
-### Wissenschaftliche Literatur und Lehrbücher
-
-**Physikalische Grundlagen und Energietechnik:**
-- *Allgemeine Empfehlung:* Einführungslehrbuch zur technischen Thermodynamik
-  (zweiter Hauptsatz, Carnot-Wirkungsgrad, Exergie).
-- *Allgemeine Empfehlung:* Lehrbuch zur Energietechnik / Energiewandlung
-  (Stromerzeugung, Wirkungsgradketten, regenerative Energien).
-- Quaschning, V.: *Regenerative Energiesysteme.* Hanser Verlag.
-  (Standardwerk zu erneuerbaren Energien, Technik und Systemintegration;
-  aktuelle Auflage vor Verwendung prüfen.)
-
-**Elektrische Energieversorgung und Netztechnik:**
-- *Allgemeine Empfehlung:* Standardwerk zur elektrischen Energieversorgung
-  (Drehstromnetz, Systemführung, Netzstabilität).
-- *Allgemeine Empfehlung:* Einschlägige Lehrmaterialien zur Systemführung und
-  zum Engpassmanagement.
-
-**Energiemärkte und Energiewirtschaft:**
-- *Allgemeine Empfehlung:* Standardlehrbuch zur Energiewirtschaft
-  (Marktdesign, Merit-Order, Preisbildung, Regulierung, Emissionshandel).
-- *Allgemeine Empfehlung:* Einführung in das Energierecht und Regulierungsrecht
-  (*Unbundling*, Netzentgelte, EnWG).
-
-**Speichertechnologien:**
-- *Allgemeine Empfehlung:* Überblicksartikel oder Lehrbuchkapitel zu stationären
-  Energiespeichern (Pumpspeicher, Druckluftspeicher, Lithium-Ionen-Batterien,
-  *Power-to-X*, Wasserstoff, Carnot-Batterien).
-- *Allgemeine Empfehlung:* Aktuelle Studien zu Batteriespeicher-Marktpotenzialen
-  (z. B. von Fraunhofer ISE, BNEF *Bloomberg New Energy Finance* oder
-  IEA *International Energy Agency*).
-
-**Wasserstoff:**
-- *Allgemeine Empfehlung:* Aktuelle Übersichtsartikel oder Studien zur
-  Wasserstoffwirtschaft (*Hydrogen Ladder*, Farbenlehre Wasserstoff, *Power-to-Gas*),
-  z. B. von Fraunhofer-Institut oder Nationale Wasserstoffstrategie der Bundesregierung.
-
-**Zukunftsthemen / Sektorkopplung / KI im Energiesystem:**
-- *Allgemeine Empfehlung:* Aktuelle Studien zur Sektorkopplung und *All-Electric Society*
-  (z. B. dena, Agora Energiewende, oder wissenschaftliche Artikel in
-  *Energy Policy* oder *Applied Energy*).
-- *Allgemeine Empfehlung:* Literatur zum Einsatz von KI und *Demand-Side-Management*
-  im Energiesystem.
-
-### Institutionelle Quellen und Datenportale
-
-- **Bundesnetzagentur (BNetzA):** Netzregulierung, Redispatch, Bilanzkreismanagement,
-  Monitoringberichte. https://www.bundesnetzagentur.de
-- **Bundesministerium für Wirtschaft und Klimaschutz (BMWK):** Kraftwerksstrategie,
-  EEG, Nationale Wasserstoffstrategie. https://www.bmwk.de
-- **Agora Energiewende:** Studien zu Energiewende, Marktdesign, Sektorkopplung.
-  https://www.agora-energiewende.de
-- **Fraunhofer ISE:** Studien zu PV, Speichern, Energiesystemtransformation.
-  https://www.ise.fraunhofer.de
-- **IEA (International Energy Agency):** *World Energy Outlook*, Energie­markt­berichte.
-  https://www.iea.org
-- **ENTSO-E:** Daten und Berichte zum europäischen Übertragungsnetz, Systemführung.
-  https://www.entsoe.eu
-- **EPEX SPOT:** Europäischer Stromhandel (*Spot Market*, *Intraday*, *Day-Ahead*).
-  https://www.epexspot.com
-- **Europäische Kommission:** EU-Klimapolitik, *Fit for 55*, *European Green Deal*,
-  EU-ETS. https://ec.europa.eu/clima
