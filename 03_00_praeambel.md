@@ -1,8 +1,8 @@
 <!--
 author:    Peter Vennemann
 email:     vennemann@fh-muenster.de
-version:   0.3.0
-date:      02.04.2026
+version:   0.4.0
+date:      03.04.2026
 language:  de
 attribute: License: [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 narrator:  Deutsch Female
@@ -44,11 +44,11 @@ Die Energieversorgung, und in besonderem Maß die **Stromversorgung**, ist Leben
 
 {{1}}
 *****
-In diesem Kurs verstehen wir die wesentlichen physikalischen, thermodynamischen, technischen und wirtschaftlichen Grundlagen unserer Energieversorgung mit Fokus auf das Stromversorgungssystem. Wir werden aktuelle Entwicklungen einordnen und künftige Entwicklungen bewerten können.
+In diesem Kurs verstehen wir die wesentlichen physikalischen, thermodynamischen, technischen und wirtschaftlichen **Grundlagen unserer Energieversorgung** mit Fokus auf das **Stromversorgungssystem**. Wir werden aktuelle Entwicklungen einordnen und künftige Entwicklungen bewerten können.
 
 Den Schwerpunkt bilden **konzeptionell dauerhafte** Grundlagen: ökonomische Prinzipien, Marktmechanismen, energiepolitische Rahmenbedingungen und die Struktur zentraler Energiemärkte. Tagesaktuelle Entwicklungen werden anhand dieser Konzepte bewertbar und Implikationen, z. B. für Siemens Produkte, ableitbar.
 
-[PDF-Version des Kursmaterials herunterladen](...)
+[PDF-Version des Kursmaterials herunterladen](https://ckew-7e3905.fh-muenster.io/ckew.pdf)
 *****
 
 {{2}}
@@ -113,13 +113,16 @@ Die Entwicklung **zentraler Regelkomponenten** erfordert ein Grundverständnis d
           +-----------------+   +----------------+           +-------------+   +--------------+ 
   Anreise |       90        |   |       90       |           |      75     |   |      75      |
           +-----------------+   +----------------+           +-------------+   +--------------+
+		  |<--Grundlagen--->|   |<----------------Stromerzeugung und Übertragung------------->|
+		  Begriffe ThD Mengen   Th.-KW Biog.-BS PV  ST  Wind  Wasser  KE  Drehstrom Netzführung
   Tag 2: 
 
     8:30          10:00   10:15        11:45           12:45  13:45   14:00  15:00
     +-----------------+   +----------------+           +----------+   +-----------+ 
     |       90        |   |       90       |           |    60    |   |    60     | Abreise
     +-----------------+   +----------------+           +----------+   +-----------+
-  
+    |<--Speicher und Wasserstoff--->|<-----------Märkte und Regulierung---------->|
+	PSW  CAES Carnot-B BESS  H2 PtX   Merit.O. Regulierung  Handel E.Sharing DSM KI
 
 ```
 *****
