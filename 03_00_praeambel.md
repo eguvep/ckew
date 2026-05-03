@@ -1,7 +1,7 @@
 <!--
 author:    Peter Vennemann
 email:     vennemann@fh-muenster.de
-version:   0.4.0
+version:   0.4.1
 date:      03.04.2026
 language:  de
 attribute: License: [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
